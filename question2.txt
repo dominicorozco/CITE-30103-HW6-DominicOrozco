@@ -1,0 +1,17 @@
+A C program moves through five main stages from source code to execution:
+
+1. Preprocessing – Handles #include and #define.  
+   *Possible Error:* Missing header file → "fatal error: stdio.h: No such file or directory"
+
+2. Compilation – Converts source code to assembly.  
+   *Possible Error:* Syntax error → "expected ';' before 'return'"
+
+3. Assembly – Converts assembly code to machine code (object file).  
+   *Possible Error:* Incorrect instruction → assembler error.
+
+4. Linking – Combines object files and libraries.  
+   *Possible Error:* Undefined reference → "undefined reference to 'main'"
+
+5. Loading – OS loads executable into memory to run.  
+   *Possible Error:* Missing executable or permission denied.
+

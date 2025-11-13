@@ -1,0 +1,8 @@
+If #include <stdio.h> is removed, the compiler won’t recognize printf.
+
+Stage that fails: Compilation  
+Expected Error Message:  
+"implicit declaration of function 'printf'" or "undefined reference to 'printf'"
+
+The compiler doesn’t know where printf is defined because the header file stdio.h provides its declaration.
+

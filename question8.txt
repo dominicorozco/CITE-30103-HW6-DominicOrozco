@@ -1,0 +1,4 @@
+Explanation of scope:
+- g_value is global: declared outside main, and is accessible anywhere in the file.
+- l_value is local: declared inside main, and is accessible only inside main.
+

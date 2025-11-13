@@ -1,0 +1,13 @@
+Identifier naming errors and corrections:
+
+1. Original: int 1value = 10;
+   - Error: Identifiers cannot start with a digit.
+   - Fix: int value1 = 10;
+
+2. Original: float avg-rate = 12.5;
+   - Error: '-' is not allowed in identifiers (interpreted as subtraction).
+   - Fix: float avg_rate = 12.5; or float avgrate = 12.5;
+
+3. Original: char Class = 'A';
+   - Note: 'Class' is allowed in C, but not recommended since it’s a keyword in some languages and can get mixed up with different meanings.
+   - Optional Fix: char class_char = 'A';

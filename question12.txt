@@ -1,0 +1,10 @@
+Original code: res = a + b << 1;
+- Problem: << has higher precedence than +. So this is interpreted as a + (b << 1)
+- With a=5, b=3: 5 + (3<<1) = 5 + 6 = 11 (if expecting 16, it's wrong)
+
+Two corrections:
+1. Using parentheses: res = (a + b) << 1;  
+2. Using arithmetic: res = (a + b) * 2;   
+
+Both fixes affect the expected arithmetic result.
+
